@@ -1,0 +1,8 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{@apply bg-slate-50 text-slate-900 dark:text-slate-100;padding-bottom:env(safe-area-inset-bottom)}
+.dark body{background:radial-gradient(circle at 15% 0,#2a1b5e,#0b1026 55%) fixed}
+@layer components{
+.card{@apply rounded-2xl border p-4 backdrop-blur border-slate-200 bg-white/80 shadow-sm dark:border-white/10 dark:bg-white/5 animate-[fade_.4s_ease]}
+.inp{@apply w-full rounded-xl border px-3 py-2 text-sm outline-none border-slate-300 bg-white dark:border-white/15 dark:bg-white/5 focus:ring-2 ring-violet-500}
+.btn{@apply inline-flex items-center gap-1 rounded-xl px-3 py-2 text-sm font-medium text-white bg-gradient-to-r from-violet-600 to-indigo-600 hover:opacity-90 disabled:opacity-50}}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1}}
